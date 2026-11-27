@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="MÔSATECH — eletrônicos com qualidade e preço justo.">
+  <title>MÔSATECH | Eletrônicos</title>
+  <link rel="stylesheet" href="mosatech_style_novo.css">
+</head>
+<body>
+  <header class="header" id="inicio">
+    <a class="logo" href="#inicio" aria-label="MÔSATECH início"><span class="logo-icon">M</span><span>MÔSA<span class="logo-accent">TECH</span></span></a>
+    <button class="menu-button" id="menuButton" aria-label="Abrir menu" aria-expanded="false">☰</button>
+    <nav class="nav" id="nav">
+      <a href="#inicio">Início</a><a href="#sobre">Sobre</a><a href="#produtos">Produtos</a><a href="#contato">Contato</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-text">
+        <span class="eyebrow">TECNOLOGIA AO SEU ALCANCE</span>
+        <h1>Eletrônicos para<br><span>o seu dia a dia.</span></h1>
+        <p>Qualidade, praticidade e preço justo para acompanhar você em todos os momentos.</p>
+        <a class="button primary" href="#produtos">Conheça os produtos <span>→</span></a>
+      </div>
+      <div class="hero-visual" aria-hidden="true">
+        <div class="circle circle-outer"></div><div class="circle circle-inner"></div>
+        <div class="headphones"><div class="band"></div><div class="cup left"></div><div class="cup right"></div></div>
+        <div class="price-label">A partir de<strong>R$ 35,00</strong></div>
+        <span class="spark spark1"></span><span class="spark spark2"></span>
+      </div>
+    </section>
+
+    <section class="benefits">
+      <div class="benefit"><span class="benefit-icon">✓</span><div><strong>Preço justo</strong><small>Ótimo custo-benefício</small></div></div>
+      <div class="benefit"><span class="benefit-icon">⚡</span><div><strong>Praticidade</strong><small>Acessórios para sua rotina</small></div></div>
+      <div class="benefit"><span class="benefit-icon">♡</span><div><strong>Atendimento</strong><small>Conte com a gente</small></div></div>
+    </section>
+
+    <section class="section about" id="sobre">
+      <div class="section-title">
+        <span class="eyebrow">QUEM SOMOS</span>
+        <h2>Bem-vindo à <span>MÔSATECH</span></h2>
+        <p>Somos uma empresa de revenda de eletrônicos. Nosso objetivo é oferecer acessórios úteis, com uma experiência de compra simples e acessível.</p>
+      </div>
+    </section>
+
+    <section class="section products" id="produtos">
+      <div class="section-title">
+        <span class="eyebrow">NOSSA VITRINE</span>
+        <h2>Produtos em destaque</h2>
+        <p>Escolha o produto desejado e preencha o formulário para enviar seu pedido.</p>
+      </div>
+      <div class="product-grid">
+        <article class="product-card">
+          <div class="product-art"><img src="IMAGENS/download.webp" alt="Fone Bluetooth" onerror="this.style.display='none';this.nextElementSibling.hidden=false"><div class="product-fallback" hidden>♫</div><span class="tag">Destaque</span></div>
+          <div class="product-details"><span class="category">ÁUDIO • BLUETOOTH</span><h3>Fone Bluetooth</h3><p>Fones Bluetooth de ótima qualidade e preço justo.</p><div class="product-row"><strong>R$ 35,00</strong><button class="button buy" data-product="Fone Bluetooth" data-price="R$ 35,00">Comprar</button></div></div>
+        </article>
+        <article class="product-card">
+          <div class="product-art product-art-2"><div class="product-fallback">♫</div><span class="tag">Tecnologia</span></div>
+          <div class="product-details"><span class="category">ÁUDIO • BLUETOOTH</span><h3>Fone Bluetooth</h3><p>Um acessório prático para ouvir suas músicas no dia a dia.</p><div class="product-row"><strong>R$ 35,00</strong><button class="button buy" data-product="Fone Bluetooth" data-price="R$ 35,00">Comprar</button></div></div>
+        </article>
+        <article class="product-card">
+          <div class="product-art product-art-3"><div class="product-fallback">♫</div><span class="tag">Popular</span></div>
+          <div class="product-details"><span class="category">ÁUDIO • BLUETOOTH</span><h3>Fone Bluetooth</h3><p>Confira esse produto da nossa seleção de eletrônicos.</p><div class="product-row"><strong>R$ 35,00</strong><button class="button buy" data-product="Fone Bluetooth" data-price="R$ 35,00">Comprar</button></div></div>
+        </article>
+      </div>
+      <p class="notice">Os pedidos são solicitações de compra. A confirmação será feita pelo responsável da MÔSATECH.</p>
+    </section>
+
+    <section class="contact" id="contato">
+      <div><span class="eyebrow">FALE COM A GENTE</span><h2>Ficou com alguma dúvida?</h2><p>Envie uma mensagem para nossa equipe.</p></div>
+      <a class="button light" href="mailto:jeronimofelipe73@gmail.com">Entrar em contato ↗</a>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <a class="logo footer-logo" href="#inicio"><span class="logo-icon">M</span><span>MÔSA<span class="logo-accent">TECH</span></span></a>
+    <p>© <span id="year"></span> MÔSATECH. Todos os direitos reservados.</p>
+    <a href="#inicio">Voltar ao topo ↑</a>
+  </footer>
+
+  <div class="modal-backdrop" id="modal" aria-hidden="true">
+    <section class="modal" role="dialog" aria-modal="true" aria-labelledby="formTitle">
+      <button class="close" id="closeModal" type="button" aria-label="Fechar formulário">×</button>
+      <span class="eyebrow">FORMULÁRIO DE PEDIDO</span>
+      <h2 id="formTitle">Faça seu pedido</h2>
+      <p class="modal-desc">Informe seus dados e o produto que deseja comprar.</p>
+      <form id="orderForm">
+        <label for="name">Nome completo</label>
+        <input id="name" name="Nome" type="text" maxlength="100" autocomplete="name" placeholder="Digite seu nome" required>
+        <label for="class">Turma</label>
+        <input id="class" name="Turma" type="text" maxlength="30" placeholder="Ex.: 1º A" required>
+        <label for="product">Produto</label>
+        <select id="product" name="Produto" required>
+          <option value="Fone Bluetooth — R$ 35,00">Fone Bluetooth — R$ 35,00</option>
+        </select>
+        <button class="button primary send-button" id="sendButton" type="submit">Enviar pedido</button>
+        <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+        <small class="privacy">Os dados serão enviados por e-mail para registrar seu pedido.</small>
+      </form>
+    </section>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
